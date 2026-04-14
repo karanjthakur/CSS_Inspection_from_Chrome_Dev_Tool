@@ -4,6 +4,8 @@ This folder contains a small practice page to learn CSS inspection using browser
 
 ## File
 
+Web Link: https://karanjthakur.github.io/CSS_Inspection_from_Chrome_Dev_Tool/
+
 - `index.html`: A simple webpage with styled elements and a short quiz.
 
 ## What to Practice
